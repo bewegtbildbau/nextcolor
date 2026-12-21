@@ -1,0 +1,884 @@
+{
+  "29qZWy54BRM13bFiEHiG": {
+    "Name": "Boulderklub",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.4286952,
+    "Latitude": 52.4951399,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Grey",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-06-16T20:08:54.457"
+    }
+  },
+  "47k1KmJ53jp8PvpH5mUG": {
+    "Name": "Das Elektra",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.3869046,
+    "Latitude": 52.5410617,
+    "Type": {
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Yellow",
+        "Name": "Level 1"
+      },
+      {
+        "Color": "Pink",
+        "Name": "Level 2"
+      },
+      {
+        "Color": "Red",
+        "Name": "Level 3"
+      },
+      {
+        "Color": "Cyan",
+        "Name": "Level 4"
+      },
+      {
+        "Color": "Purple",
+        "Name": "Level 5"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 6"
+      },
+      {
+        "Color": "Black",
+        "Name": "Level 7"
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-04-07T17:35:37.687613"
+    }
+  },
+  "5D3eGzLfC6JrHEbReWst": {
+    "Name": "Calw",
+    "Country": "Deutschland",
+    "Longitude": 8.7425205,
+    "Latitude": 48.7126752,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-10T14:57:03.987048"
+    }
+  },
+  "6jy72nGClrWqS1KawJ6T": {
+    "Name": "Berta Block",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.4099068,
+    "Latitude": 52.5636824,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      },
+      {
+        "Color": "Grey",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-05T17:30:51.115"
+    }
+  },
+  "8cweOVsbW0u0IYpZWUrO": {
+    "Name": "Snežnik",
+    "Country": "Czechia",
+    "Longitude": 14.088157676160336,
+    "Latitude": 50.791451931977946,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-05T18:43:30.819155"
+    }
+  },
+  "AjssQMPuBUDSW5bpgCux": {
+    "Name": "Sintra",
+    "Country": "Portugal",
+    "Longitude": -9.421496540307999,
+    "Latitude": 38.77719745180409,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-06T14:28:44.428154"
+    }
+  },
+  "BMktYtgFjrtTLpvvjGjN": {
+    "Name": "Albarracín",
+    "Country": "Spain",
+    "Longitude": -1.4066081,
+    "Latitude": 40.3873644,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-20T18:37:36.363040"
+    }
+  },
+  "J3yygrc2wiQ9Ot3sDhAl": {
+    "Name": "Magic Mountain",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.381547999999999,
+    "Latitude": 52.548763,
+    "Type": {
+      "Climbing": "true",
+      "Gym": "true"
+    },
+    "Climbing Grading System": "UIAA",
+    "LastModified": {
+      "$date": "2025-09-09T21:48:11.453"
+    }
+  },
+  "K6dJ6MZK2iMMlU0QGybf": {
+    "Name": "Der Kegel",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.454464699999999,
+    "Latitude": 52.5071382,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Grey",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-09T21:48:12.666"
+    }
+  },
+  "LSUbCoav02LLmFBtVxa8": {
+    "Name": "Bright Site",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.365492500000002,
+    "Latitude": 52.481853199999996,
+    "Type": {
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-09T16:17:36.608"
+    }
+  },
+  "MEBAOfkYVKkgBbhdbQwz": {
+    "Name": "Ostbloc",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.488383599999999,
+    "Latitude": 52.4912363,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Indigo",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Grey",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-05-10T15:29:12.423542"
+    }
+  },
+  "No8zg8pKyDvJukefIc1G": {
+    "Name": "DAV Kletterzentrum",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.362643,
+    "Latitude": 52.528422199999994,
+    "Type": {
+      "Climbing": "true",
+      "Gym": "true"
+    },
+    "Climbing Grading System": "UIAA",
+    "LastModified": {
+      "$date": "2025-09-09T21:48:17.294"
+    }
+  },
+  "T4IC9VNFt1Ap9P0qKBcd": {
+    "Name": "Silvapark",
+    "Country": "Austria",
+    "Longitude": 10.1455624,
+    "Latitude": 46.965663,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-06T14:28:46.572115"
+    }
+  },
+  "UGB2XtSL23iADqo2w7Z4": {
+    "Name": "Bahratal",
+    "Country": "Germany",
+    "Longitude": 13.982013612985611,
+    "Latitude": 50.883413286871196,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-05T22:16:24.255082"
+    }
+  },
+  "Vz19sVPhxQESaslgmg3U": {
+    "Name": "Fontainebleau",
+    "Country": "France",
+    "Longitude": 2.7016199999999997,
+    "Latitude": 48.404675999999995,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-06T09:39:20.921139"
+    }
+  },
+  "XKbjYgsty6vn1hR3gWkQ": {
+    "Name": "Kletterarena Heilbronn",
+    "City": "Heilbronn",
+    "Country": "Deutschland",
+    "Longitude": 9.2084941,
+    "Latitude": 49.1714431,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Climbing": "true",
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": "1"
+      },
+      {
+        "Color": "Deep Orange",
+        "Name": "2"
+      },
+      {
+        "Color": "Green",
+        "Name": "3"
+      },
+      {
+        "Color": "Black",
+        "Name": "4"
+      },
+      {
+        "Color": "Blue",
+        "Name": "5"
+      },
+      {
+        "Color": "Red",
+        "Name": "6"
+      },
+      {
+        "Color": "Yellow",
+        "Name": "7"
+      }
+    ],
+    "Climbing Grading System": "UIAA",
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-26T10:34:28.013805"
+    }
+  },
+  "cfIpR7putKVsGMF6FhFx": {
+    "Name": "La Capelle",
+    "Country": "France",
+    "Longitude": 4.5324017,
+    "Latitude": 44.0531351,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-04-08T10:46:21.928655"
+    }
+  },
+  "epJu0aPDEh7VWni6tyhA": {
+    "Name": "La Petriza",
+    "Country": "Spain",
+    "Longitude": -3.898502290248871,
+    "Latitude": 40.75147151647572,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true",
+      "Climbing": "true"
+    },
+    "Climbing Grading System": "French",
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-20T20:37:21.943762"
+    }
+  },
+  "frD3IoXAZIrb5doI3qrM": {
+    "Name": "Bouldergarten",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.4514319,
+    "Latitude": 52.479407599999995,
+    "Type": {
+      "Climbing": "true",
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 1"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 2"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 3"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 4"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 5"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 6"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 7"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 8"
+      },
+      {
+        "Color": "Deep Purple",
+        "Name": "Level 9"
+      }
+    ],
+    "Climbing Grading System": "UIAA",
+    "LastModified": {
+      "$date": "2026-12-10T17:08:38.498737"
+    }
+  },
+  "naghHnr0ANx8D2gZWKhm": {
+    "Name": "Onyx",
+    "City": "Leipzig",
+    "Country": "Germany",
+    "Longitude": 12.3054926,
+    "Latitude": 51.3464885,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Cyan",
+        "Name": ""
+      },
+      {
+        "Color": "Indigo",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      },
+      {
+        "Color": "Brown",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-04-08T11:55:16.322727"
+    }
+  },
+  "pt6UvWIJkNsjrzK2PBMv": {
+    "Name": "Südbloc",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.3796306,
+    "Latitude": 52.4399135,
+    "Type": {
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Grey",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-09T21:48:14.579"
+    }
+  },
+  "qhlCJWQP541BSpL7SC7H": {
+    "Name": "Basement Berlin",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.3842346,
+    "Latitude": 52.5036269,
+    "Type": {
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-09T21:30:40.841"
+    }
+  },
+  "rZbtT0WXgK5S4xsRhCuW": {
+    "Name": "Fhain Berlin",
+    "City": "Berlin",
+    "Country": "Germany",
+    "Longitude": 13.4369048,
+    "Latitude": 52.5222042,
+    "Type": {
+      "Gym Grading": "true",
+      "Gym": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "White",
+        "Name": ""
+      },
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "Black",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-09T21:48:16.262"
+    }
+  },
+  "rv3BK3UNiAYVo0XQwelE": {
+    "Name": "Magic Wood",
+    "Country": "Switzerland",
+    "Longitude": 9.437686099999999,
+    "Latitude": 46.566843299999995,
+    "Type": {
+      "Bouldering Grades": "true",
+      "Crag": "true"
+    },
+    "Bouldering Grading System": "Fontainebleau",
+    "LastModified": {
+      "$date": "2026-03-06T14:30:07.313304"
+    }
+  },
+  "txQjbJnAR8RgfxMvOeS9": {
+    "Name": "Morgenbachtal",
+    "Country": "Germany",
+    "Longitude": 7.843568899999999,
+    "Latitude": 49.998111699999995,
+    "Type": {
+      "Crag": "true",
+      "Climbing": "true"
+    },
+    "Climbing Grading System": "UIAA",
+    "LastModified": {
+      "$date": "2026-03-06T14:26:23.869963"
+    }
+  },
+  "ukNiXRsbIxzWaCCE8677": {
+    "Name": "Café Kraft",
+    "City": "Nürnberg",
+    "Country": "Germany",
+    "Longitude": 11.12271,
+    "Latitude": 49.47989,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Yellow",
+        "Name": ""
+      },
+      {
+        "Color": "Purple",
+        "Name": ""
+      },
+      {
+        "Color": "Green",
+        "Name": ""
+      },
+      {
+        "Color": "Pink",
+        "Name": ""
+      },
+      {
+        "Color": "Orange",
+        "Name": ""
+      },
+      {
+        "Color": "Blue",
+        "Name": ""
+      },
+      {
+        "Color": "Red",
+        "Name": ""
+      },
+      {
+        "Color": "White",
+        "Name": ""
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-06-17T13:23:53.865"
+    }
+  },
+  "uwg6DmdStF2YDF0YIich": {
+    "Name": "Eifelblock Metternich",
+    "City": "Koblenz",
+    "Country": "Germany",
+    "Longitude": 7.5530976,
+    "Latitude": 50.369720099999995,
+    "Type": {
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Green",
+        "Name": "1"
+      },
+      {
+        "Color": "Blue",
+        "Name": "2"
+      },
+      {
+        "Color": "Grey",
+        "Name": "3"
+      },
+      {
+        "Color": "Yellow",
+        "Name": "4"
+      },
+      {
+        "Color": "Red",
+        "Name": "5"
+      },
+      {
+        "Color": "Black",
+        "Name": "6"
+      },
+      {
+        "Color": "White",
+        "Name": "7"
+      },
+      {
+        "Color": "Pink",
+        "Name": "8"
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-04-01T16:06:32.783846"
+    }
+  },
+  "yjKjOa94iRDLz8TKjftr": {
+    "Name": "Griffwerk Ludwigsburg",
+    "City": "Ludwigsburg",
+    "Country": "Deutschland",
+    "Longitude": 9.216507499999999,
+    "Latitude": 48.8925969,
+    "Type": {
+      "Climbing": "true",
+      "Gym": "true",
+      "Gym Grading": "true"
+    },
+    "Gym Grading": [
+      {
+        "Color": "Black",
+        "Name": "1"
+      },
+      {
+        "Color": "White",
+        "Name": "2"
+      },
+      {
+        "Color": "Green",
+        "Name": "3"
+      },
+      {
+        "Color": "Yellow",
+        "Name": "4"
+      },
+      {
+        "Color": "Blue",
+        "Name": "5"
+      },
+      {
+        "Color": "Pink",
+        "Name": "6"
+      },
+      {
+        "Color": "Brown",
+        "Name": "7"
+      }
+    ],
+    "Climbing Grading System": "UIAA",
+    "LastModified": {
+      "$date": "2026-03-11T14:05:32.910334"
+    }
+  }
+}

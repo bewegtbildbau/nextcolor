@@ -1,0 +1,522 @@
+{
+  "6aKR7vLh4C7h4xsD5zxm": {
+    "Name": "Cycling",
+    "LastModified": {
+      "$date": "2025-09-16T21:18:43.242"
+    }
+  },
+  "7nWTOubx72rvmbMTe9LW": {
+    "Name": "Climbing",
+    "LastModified": {
+      "$date": "2025-07-08T09:13:17.862"
+    }
+  },
+  "AO69461W1sxKPHTWhQU3": {
+    "Name": "Hiking",
+    "LastModified": {
+      "$date": "2025-09-16T21:29:47.951"
+    }
+  },
+  "IoRpkDcwBpCZJqTIrDBL": {
+    "Name": "Yoga",
+    "LastModified": {
+      "$date": "2025-09-16T21:28:25.510"
+    }
+  },
+  "MrguFS22NihdHz8LLUSE": {
+    "Name": "Bouldering",
+    "LastModified": {
+      "$date": "2025-07-07T22:47:44.380"
+    }
+  },
+  "OdXLgoL8jEAmvPfb8z7F": {
+    "Name": "Running",
+    "LastModified": {
+      "$date": "2025-09-16T21:29:25.564"
+    }
+  },
+  "kRYbvTfTiLXnAWB9OgrN": {
+    "Name": "Campus",
+    "Workouts": [
+      {
+        "Name": "Advanced Campus Power",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "1-4-7 Laddering",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "4"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "rest",
+                "Type": "Number",
+                "Value": "180"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Campus Endurance",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "Ladders",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "duration",
+                "Type": "Number",
+                "Value": "45"
+              },
+              {
+                "Name": "rest",
+                "Type": "Number",
+                "Value": "240"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Basic Campus Power",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "1-3-5 Laddering",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "5"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "rest",
+                "Type": "Number",
+                "Value": "120"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Campus Max Power",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "1-5-9 Max Reach",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "5"
+              },
+              {
+                "Name": "attempts",
+                "Type": "Number",
+                "Value": "1"
+              },
+              {
+                "Name": "rest_seconds",
+                "Type": "Number",
+                "Value": "300"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-16T21:18:31.687"
+    }
+  },
+  "kXG4p6voR47ZpEtYdu8g": {
+    "Name": "Tests/Benchmarks",
+    "Workouts": [
+      {
+        "Name": "Magnus Climbing Test",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "Max Finger Strength",
+            "Fields": [
+              {
+                "Name": "Points",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          },
+          {
+            "Name": "Max Pull Up",
+            "Fields": [
+              {
+                "Name": "Points",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          },
+          {
+            "Name": "L Sit / Front Lever",
+            "Fields": [
+              {
+                "Name": "Points",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          },
+          {
+            "Name": "Bar Hang",
+            "Fields": [
+              {
+                "Name": "Points",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-16T21:17:57.769"
+    }
+  },
+  "rgbrIwSXHQwuWhDEgkdT": {
+    "Name": "Training Board",
+    "Boards": [
+      {
+        "Name": "MoonBoard",
+        "Board Grading System": "Fontainebleau"
+      },
+      {
+        "Name": "Kilter Board",
+        "Board Grading System": "Fontainebleau"
+      },
+      {
+        "Name": "Tension Board",
+        "Board Grading System": "Fontainebleau"
+      },
+      {
+        "Name": "Spray Wall",
+        "Board Grading System": "Fontainebleau"
+      }
+    ],
+    "LastModified": {
+      "$date": "2025-09-16T21:26:44.371"
+    }
+  },
+  "wNEL5BR94cCpLPVnb1xU": {
+    "Name": "Hangboard",
+    "Workouts": [
+      {
+        "Name": "Repeaters",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "Hangs",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "5"
+              },
+              {
+                "Name": "hang",
+                "Type": "Number",
+                "Value": "7"
+              },
+              {
+                "Name": "rest",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "6"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Max Hangs",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "Hangs",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "5"
+              },
+              {
+                "Name": "hang",
+                "Type": "Number",
+                "Value": "10"
+              },
+              {
+                "Name": "rest",
+                "Type": "Number",
+                "Value": "180"
+              },
+              {
+                "Name": "weight",
+                "Type": "Number",
+                "Value": "0"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Beasty 5B",
+        "Public": true
+      },
+      {
+        "Name": "Beasty 5A",
+        "Public": true
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-03-05T22:18:04.833420"
+    }
+  },
+  "wboKd8fa8iDfpkoVYopT": {
+    "Name": "Strength",
+    "Workouts": [
+      {
+        "Name": "Erik's Gym Full body",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "full tuck front lever row",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "10"
+              }
+            ]
+          },
+          {
+            "Name": "explosive high pullups",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          },
+          {
+            "Name": "dips",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          },
+          {
+            "Name": "hanging windshield wipers",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "8"
+              }
+            ]
+          },
+          {
+            "Name": "pistol squats",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "2"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "Erik's full body",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "pull ups",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "6"
+              },
+              {
+                "Name": "weight",
+                "Type": "Number",
+                "Value": "25"
+              }
+            ]
+          },
+          {
+            "Name": "Ab roller knees",
+            "Fields": [
+              {
+                "Name": "Sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "Reps",
+                "Type": "Number",
+                "Value": "10"
+              }
+            ]
+          },
+          {
+            "Name": "pistol squats",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "7"
+              },
+              {
+                "Name": "weight",
+                "Type": "Number",
+                "Value": "0"
+              }
+            ]
+          },
+          {
+            "Name": "push ups",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "pull ups only",
+        "Public": true,
+        "Exercises": [
+          {
+            "Name": "pull ups",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "3"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "6"
+              },
+              {
+                "Name": "weight",
+                "Type": "Number",
+                "Value": "12"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "chin ups only",
+        "Exercises": [
+          {
+            "Name": "one arm chin ups",
+            "Fields": [
+              {
+                "Name": "sets",
+                "Type": "Number",
+                "Value": "5"
+              },
+              {
+                "Name": "reps",
+                "Type": "Number",
+                "Value": "1"
+              },
+              {
+                "Name": "pully weight",
+                "Type": "Number",
+                "Value": "6"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "LastModified": {
+      "$date": "2026-04-14T11:57:52.354681"
+    }
+  }
+}
