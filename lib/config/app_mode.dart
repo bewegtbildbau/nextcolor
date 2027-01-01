@@ -3,7 +3,6 @@ import 'dart:developer';
 import 'dart:io';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_app_check/firebase_app_check.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
@@ -24,46 +23,84 @@ import 'package:nextcolor/firebase_options.dart';
 ///   local build; in the Firebase build when the user picks "Use without
 ///   account".
 ///
-/// In local mode Firebase is not started at all, so nothing (crash reports,
-/// analytics) is sent.
+/// In local mode the app does not start Firebase, so no crash reports are sent.
 bool get accountMode => backend.isOnline;
 
 const _modeFile = 'app_mode.json';
 const _localOnlyKey = 'localOnly';
+const _crashReportsKey = 'crashReports';
 
 Future<File> _modeFilePath() async {
   final directory = await getApplicationDocumentsDirectory();
   return File('${directory.path}/$_modeFile');
 }
 
-/// Whether the user chose to use the Firebase build without an account.
-Future<bool> loadLocalOnlyChoice() async {
+Future<Map<String, dynamic>> _readChoices() async {
   try {
     final file = await _modeFilePath();
-    if (!await file.exists()) return false;
+    if (!await file.exists()) return {};
     final data = jsonDecode(await file.readAsString());
-    return data is Map && data[_localOnlyKey] == true;
+    return data is Map<String, dynamic> ? data : {};
   } catch (e) {
     log('Could not read $_modeFile: $e');
-    return false;
+    return {};
   }
 }
 
-Future<void> saveLocalOnlyChoice(bool localOnly) async {
+Future<void> _saveChoice(String key, bool value) async {
+  final choices = await _readChoices();
   final file = await _modeFilePath();
-  await file.writeAsString(jsonEncode({_localOnlyKey: localOnly}));
+  await file.writeAsString(jsonEncode({...choices, key: value}));
+}
+
+/// Whether the user chose to use the Firebase build without an account.
+Future<bool> loadLocalOnlyChoice() async =>
+    (await _readChoices())[_localOnlyKey] == true;
+
+Future<void> saveLocalOnlyChoice(bool localOnly) =>
+    _saveChoice(_localOnlyKey, localOnly);
+
+/// Whether the user agreed to send crash reports. Null until they were asked.
+Future<bool?> loadCrashReportsChoice() async {
+  final choice = (await _readChoices())[_crashReportsKey];
+  return choice is bool ? choice : null;
+}
+
+Future<void> saveCrashReportsChoice(bool allowed) =>
+    _saveChoice(_crashReportsKey, allowed);
+
+bool? _crashReportsChoice;
+
+/// The user's answer to [loadCrashReportsChoice], as loaded at startup or
+/// changed since.
+bool? get crashReportsChoice => _crashReportsChoice;
+
+/// Crash reports are only sent in account mode and with the user's consent.
+bool get crashReportsEnabled =>
+    useFirebase && accountMode && _crashReportsChoice == true;
+
+/// Saves and applies the user's answer. Only call in account mode.
+Future<void> setCrashReportsChoice(bool allowed) async {
+  _crashReportsChoice = allowed;
+  await _setCrashReporting(allowed);
+  try {
+    await saveCrashReportsChoice(allowed);
+  } catch (e) {
+    log('Could not save the crash report choice: $e');
+  }
 }
 
 /// Sets [backend] for the mode saved on the device. Call before the
 /// providers are created.
 Future<void> selectBackendFromSavedMode() async {
   final localOnly = !useFirebase || await loadLocalOnlyChoice();
+  _crashReportsChoice = await loadCrashReportsChoice();
   await _selectBackend(localOnly: localOnly);
 }
 
 Future<void> _selectBackend({required bool localOnly}) async {
   if (localOnly) {
-    if (_firebaseStarted) await _setFirebaseCollection(false);
+    if (_firebaseStarted) await _setCrashReporting(false);
     backend = LocalBackend();
   } else {
     await _startFirebase();
@@ -112,14 +149,14 @@ Future<void> _startFirebase() async {
     }
     _firebaseStarted = true;
   }
-  await _setFirebaseCollection(true);
+  await _setCrashReporting(_crashReportsChoice == true);
 }
 
-/// Crash reports and analytics are off by default (AndroidManifest.xml) and
-/// only switched on for account mode.
-Future<void> _setFirebaseCollection(bool enabled) async {
+/// Crash reports are off by default (AndroidManifest.xml). Crashlytics
+/// remembers this setting, so it is also switched off explicitly: earlier app
+/// versions switched it on without asking.
+Future<void> _setCrashReporting(bool enabled) async {
   await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(enabled);
-  await FirebaseAnalytics.instance.setAnalyticsCollectionEnabled(enabled);
   if (enabled) {
     FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterFatalError;
     PlatformDispatcher.instance.onError = (error, stack) {
@@ -129,6 +166,8 @@ Future<void> _setFirebaseCollection(bool enabled) async {
   } else {
     FlutterError.onError = FlutterError.presentError;
     PlatformDispatcher.instance.onError = null;
+    // Otherwise crashes from before the consent are sent once it is given.
+    await FirebaseCrashlytics.instance.deleteUnsentReports();
   }
 }
 

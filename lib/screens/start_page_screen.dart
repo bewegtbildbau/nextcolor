@@ -310,6 +310,21 @@ class _StartPageScreenState extends State<StartPageScreen> {
             },
           ),
           const Divider(),
+          if (accountMode) ...[
+            drawerSectionHeader(context, 'Privacy'),
+            StatefulBuilder(
+              builder: (context, setTileState) => SwitchListTile(
+                secondary: const Icon(Icons.bug_report_outlined),
+                title: const Text('Send crash reports'),
+                value: crashReportsChoice == true,
+                onChanged: (allowed) async {
+                  await setCrashReportsChoice(allowed);
+                  if (context.mounted) setTileState(() {});
+                },
+              ),
+            ),
+            const Divider(),
+          ],
           drawerSectionHeader(context, 'Help & feedback'),
           drawerScreenTile(context, const Icon(Icons.help_outline_rounded),
               'App tour', (_) => const OnboardingScreen()),

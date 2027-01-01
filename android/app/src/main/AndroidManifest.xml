@@ -21,13 +21,7 @@
         <meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="${MAPS_API_KEY}" />
-        <meta-data
-            android:name="google_analytics_adid_collection_enabled"
-            android:value="false" />
-        <!-- Off until the app switches them on for account mode (app_mode.dart). -->
-        <meta-data
-            android:name="firebase_analytics_collection_enabled"
-            android:value="false" />
+        <!-- Off until the user agrees to crash reports (app_mode.dart). -->
         <meta-data
             android:name="firebase_crashlytics_collection_enabled"
             android:value="false" />

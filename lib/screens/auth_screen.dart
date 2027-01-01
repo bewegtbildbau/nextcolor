@@ -2,6 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:nextcolor/config/app_mode.dart';
+import 'package:nextcolor/screens/crash_reports_screen.dart';
 import 'package:nextcolor/screens/start_page_screen.dart';
 import 'package:nextcolor/widgets/logo_widget.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -79,9 +80,10 @@ class _AuthScreenState extends State<AuthScreen> {
       builder: (context) => AlertDialog(
         title: const Text('Use without account?'),
         content: const Text(
-            'Your sessions stay on this phone only: they are not synced or '
-            'backed up, and you can\'t share activities or locations. No '
-            'crash reports or analytics are sent.\n\n'
+            'Your sessions stay on this phone and are not synced. They are '
+            'only backed up if Android backup is turned on in your phone\'s '
+            'settings. You can\'t share activities or locations. No crash '
+            'reports are sent.\n\n'
             'You can sign in later from the menu and move your data with '
             '"Export your data" and "Import your data".'),
         actions: [
@@ -109,7 +111,15 @@ class _AuthScreenState extends State<AuthScreen> {
     return StreamBuilder<User?>(
       stream: FirebaseAuth.instance.authStateChanges(),
       builder: (context, snapshot) {
-        if (snapshot.hasData) return const StartPageScreen();
+        if (snapshot.hasData) {
+          if (crashReportsChoice == null) {
+            return CrashReportsScreen(onChoice: (allowed) async {
+              await setCrashReportsChoice(allowed);
+              if (mounted) setState(() {});
+            });
+          }
+          return const StartPageScreen();
+        }
 
         return Scaffold(
           body: SafeArea(

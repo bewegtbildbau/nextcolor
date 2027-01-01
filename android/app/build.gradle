@@ -114,8 +114,7 @@ dependencies {
     debugImplementation("com.google.firebase:firebase-appcheck-debug")
     releaseImplementation("com.google.firebase:firebase-appcheck-playintegrity")
 
-    // Add the dependencies for the Crashlytics and Analytics libraries
+    // Add the dependency for the Crashlytics library
     // When using the BoM, you don't specify versions in Firebase library dependencies
     implementation("com.google.firebase:firebase-crashlytics")
-    implementation("com.google.firebase:firebase-analytics")
 }
