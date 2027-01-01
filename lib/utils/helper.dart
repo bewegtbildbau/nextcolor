@@ -115,6 +115,9 @@ class TotalSent {
   }
 }
 
+/// The precise current position. Fails if it is not available, also when the
+/// user only allowed approximate location: that can be kilometres off, so it
+/// would pick the wrong gym or be saved as the position of a new one.
 Future<MapPosition> getPosition() async {
   bool serviceEnabled;
   LocationPermission permission;
@@ -137,8 +140,13 @@ Future<MapPosition> getPosition() async {
         'Location permissions are permanently denied, we cannot request permissions.');
   }
 
-  // Always ask for a fresh fix (full accuracy: lower settings can be off by
-  // ~100 m, the whole gym matching radius). A cached fix alone can be stale,
+  if (await Geolocator.getLocationAccuracy() ==
+      LocationAccuracyStatus.reduced) {
+    return Future.error('Only approximate location is allowed.');
+  }
+
+  // Always ask for a fresh fix (full accuracy: the position can become that
+  // of a new location). A cached fix alone can be stale,
   // e.g. from the drive to the gym or an emulator location that was changed.
   final Future<Position> current = Geolocator.getCurrentPosition();
 

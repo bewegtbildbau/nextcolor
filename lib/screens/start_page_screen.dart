@@ -403,7 +403,7 @@ class _StartPageScreenState extends State<StartPageScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  "${appData.appName} ${appData.version}+${appData.buildNumber} (beta)",
+                  "${appData.appName} ${appData.version}+${appData.buildNumber}",
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 const SizedBox(height: 4),

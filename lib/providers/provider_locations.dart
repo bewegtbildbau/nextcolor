@@ -225,23 +225,27 @@ class LocationPresets extends ChangeNotifier {
     return Location("");
   }
 
+  /// The nearest location within [distanceSearchRadius] of [mapPosition], or a
+  /// nameless one if there is none. At the same distance the first one wins.
   Location getLocationFromPosition(MapPosition? mapPosition) {
-    // returns the first close location
-    if (mapPosition != null) {
-      if (mapPosition.isNotEmpty) {
-        for (Location location in _locations) {
-          if (location.mapPosition.isNotEmpty) {
-            // log("${location.name} ${distanceBetween(mapPosition, location.mapPosition).toString()}");
-            if (distanceBetween(mapPosition, location.mapPosition) <
-                distanceSearchRadius) {
-              return (location.copyWith());
-            }
-          }
+    Location? nearest;
+    double nearestDistance = distanceSearchRadius.toDouble();
+
+    if (mapPosition != null && mapPosition.isNotEmpty) {
+      for (final location in _locations) {
+        if (location.mapPosition.isEmpty) continue;
+        final distance = distanceBetween(mapPosition, location.mapPosition);
+        if (distance < nearestDistance) {
+          nearest = location;
+          nearestDistance = distance;
         }
       }
     }
-    logger.d("No location found via position");
-    return Location("");
+    if (nearest == null) {
+      logger.d("No location found via position");
+      return Location("");
+    }
+    return nearest.copyWith();
   }
 
   /// Loads locations from the local cache and, unless [cacheOnly] is set, also
