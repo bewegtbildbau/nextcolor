@@ -82,8 +82,9 @@ class _AuthScreenState extends State<AuthScreen> {
         content: const Text(
             'Your sessions stay on this phone and are not synced. They are '
             'only backed up if Android backup is turned on in your phone\'s '
-            'settings. You can\'t share activities or locations. No crash '
-            'reports are sent.\n\n'
+            'settings. You can\'t share activities or locations. Nextcolor '
+            'sends no crash reports. Google Maps may collect technical data '
+            'when you open a map.\n\n'
             'You can sign in later from the menu and move your data with '
             '"Export your data" and "Import your data".'),
         actions: [
